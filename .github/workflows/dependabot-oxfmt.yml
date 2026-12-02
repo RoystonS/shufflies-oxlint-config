@@ -161,7 +161,7 @@ jobs:
 
       - name: Download the formatting patch
         if: steps.target.outputs.current == 'true'
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v4.1.3
         with:
           name: oxfmt-format-patch-${{ github.run_id }}
           path: ${{ runner.temp }}/oxfmt-patch
