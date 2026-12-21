@@ -61,8 +61,8 @@
     "oxlint-tsgolint": "^7.0.2008",
     "rimraf": "^6.1.4",
     "semantic-release": "26.0.2",
-    "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "peerDependencies": {
     "oxlint": "^1.93.0",
